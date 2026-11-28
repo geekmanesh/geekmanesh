@@ -1,16 +1,17 @@
 ```python
-class SoftwareEngineer(Human):
+class DevOpsEngineer(Human):
+    """Ship reliable systems with CI/CD and observability — rooted in Python & backend craft."""
 
     def __init__(self):
         self.name: str = "Hamidreza Qareqani"
-        self.role: str = "Back-end Developer"
+        self.role: str = "DevOps Engineer"
         self.language_spoken: dict = {"fa": "Persian/Farsi", "en": "English/USA"}
 
     def say_hi(self):
         print("Thanks for visiting my profile! Feel free to explore my projects.")
 
 
-me = SoftwareEngineer()
+me = DevOpsEngineer()
 me.say_hi()
 ```
 
@@ -18,7 +19,9 @@ me.say_hi()
 
 **About Me:**
 
-I'm a **Python Backend Developer** who's genuinely excited about how the web works under the hood. APIs, backend architecture, data flow — this stuff fascinates me, and I'm always hungry to learn more.
+I'm a **DevOps Engineer** focused on **CI/CD**, **GitLab**, **containers**, and **observability** — pipelines that ship safely, workloads that run in **Docker**, and signals you can trust through **logging**, **Prometheus**, **Grafana**, and **Alloy**. I plan to keep building in this space for years to come.
+
+I'm still a developer at heart: skilled in **Python** and **backend** work (APIs, architecture, data flow). That foundation shapes how I automate, operate, and improve platforms.
 
 <p align="center">
   <a href="mailto:geekmanesh@gmail.com"><img src="https://img.shields.io/badge/gmail-%23D14836.svg?&style=for-the-badge&logo=gmail&logoColor=00FF00&color=0d006e" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
@@ -37,6 +40,10 @@ I'm a **Python Backend Developer** who's genuinely excited about how the web wor
 ![Visual Studio](https://custom-icon-badges.demolab.com/badge/Visual%20Studio-5C2D91.svg?&logo=visualstudio&logoColor=00FF00&color=0d006e&style=for-the-badge)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=00FF00&color=0d006e)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=00FF00&color=0d006e)
+![GitLab CI](https://img.shields.io/badge/GitLab_CI-FC6D26?style=for-the-badge&logo=gitlab&logoColor=00FF00&color=0d006e)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=00FF00&color=0d006e)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=00FF00&color=0d006e)
+![Grafana Alloy](https://img.shields.io/badge/Grafana_Alloy-F46800?style=for-the-badge&logo=grafana&logoColor=00FF00&color=0d006e)
 
 **Languages & Frameworks & Libraries**
 
