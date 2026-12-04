@@ -1,7 +1,5 @@
 ```python
 class DevOpsEngineer(Human):
-    """Ship reliable systems with CI/CD and observability — rooted in Python & backend craft."""
-
     def __init__(self):
         self.name: str = "Hamidreza Qareqani"
         self.role: str = "DevOps Engineer"
@@ -19,7 +17,7 @@ me.say_hi()
 
 **About Me:**
 
-I'm a **DevOps Engineer** focused on **CI/CD**, **GitLab**, **containers**, and **observability** — pipelines that ship safely, workloads that run in **Docker**, and signals you can trust through **logging**, **Prometheus**, **Grafana**, and **Alloy**. I plan to keep building in this space for years to come.
+I'm a **DevOps Engineer** focused on **CI/CD**, **Automation**, **Linux**, and **System Design**. I plan to keep building in this space for years to come.
 
 I'm still a developer at heart: skilled in **Python** and **backend** work (APIs, architecture, data flow). That foundation shapes how I automate, operate, and improve platforms.
 
@@ -59,6 +57,4 @@ I'm still a developer at heart: skilled in **Python** and **backend** work (APIs
 
 <p align="center">
   <img src="https://gh-readme-profile.vercel.app/api?username=geekmanesh&bg_color=0d006e&title_color=00FF00&text_color=FFFF00&icon_color=00FF00&hide_border=true&border_radius=10&stroke_color=00FF00&username_color=00FF00&revert=true&photo_quality=100&title=%20" />
-
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=geekmanesh&point=000000&title_color=ffffff&bg_color=0d006e&line=00FF00&hide_border=true&area=true&area_color=0d006e&color=ffffff&hide_title=true&days=33&">
 </p>
