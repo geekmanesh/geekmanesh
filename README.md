@@ -24,6 +24,7 @@ I'm still a developer at heart: skilled in **Python** and **backend** work (APIs
 <p align="center">
   <a href="mailto:geekmanesh@gmail.com"><img src="https://img.shields.io/badge/gmail-%23D14836.svg?&style=for-the-badge&logo=gmail&logoColor=00FF00&color=0d006e" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/geekmanesh/"><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?&style=for-the-badge&logo=linkedin&logoColor=00FF00&color=0d006e" /></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://x.com/geekmanesh"><img src="https://img.shields.io/badge/X-000000.svg?style=for-the-badge&logo=x&logoColor=00FF00&color=0d006e" /></a>
 </p>
 
 **Development Environment:**
